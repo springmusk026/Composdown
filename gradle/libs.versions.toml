@@ -28,7 +28,7 @@ androidx-test-junit = "1.3.0"
 # Quality tooling
 spotless = "8.12.0"
 ktlint = "1.8.0"
-compose-rules = "0.6.8"
+compose-rules = "0.6.10"
 detekt = "1.23.8"
 # detekt 1.23.x embeds this Kotlin compiler version and must run with it.
 detekt-kotlin = "2.0.21"

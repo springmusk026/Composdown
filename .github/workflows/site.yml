@@ -36,7 +36,7 @@ jobs:
           cp config/site/index.html config/site/logo.svg site/
           cp -r build/dokka/html site/api
           cp -r sample/web/build/dist/wasmJs/productionExecutable site/demo
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
